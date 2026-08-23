@@ -1,140 +1,178 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Youssef%20Mohamed&fontSize=55&fontColor=00F0FF&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%7C%20AI%20Developer&descAlignY=58&descSize=20&descColor=B8FFF9" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:8A2BE2,50:FF00E4,100:00F0FF&height=230&section=header&text=YOUSSEF.exe&fontSize=65&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=%3C%20AI%20Player%20%7C%20ML%20Engineer%20%7C%20Level%2019%20%3E&descAlignY=58&descSize=18&descColor=00F0FF" width="100%"/>
 
-<a href="https://www.linkedin.com/in/youssef-mohamed-mm/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=650&lines=Machine+Learning+Engineer;AI+%26+Data+Science+Enthusiast;Building+Real-World+AI+Solutions;Founder+%40+Retzy.eg" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2500&pause=900&color=FF00E4&center=true&vCenter=true&width=750&lines=LOADING+AI.MODELS...;INITIALIZING+NEURAL_NET;PLAYER%3A+YOUSSEF+MOHAMED;CLASS%3A+MACHINE+LEARNING+ENGINEER;STATUS%3A+READY+TO+DEPLOY" alt="Typing SVG" />
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=00F0FF&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=youssef-mm&label=VISITORS+DETECTED&color=FF00E4&style=for-the-badge"/>
 
 </div>
 
 <br/>
 
-## 🧠 About Me
+## 🎮 PLAYER STATUS
 
-```yaml
-about_me:
-  name: "Youssef Mohamed"
-  role: "Machine Learning Engineer & AI Developer"
-  location: "Cairo, Egypt 🇪🇬"
-  
-  education:
-    degree: "B.Sc. Computer Science — AI & Software Development"
-    university: "Arab Open University (AOU)"
-    duration: "2024 - 2028"
-    gpa: "3.18 / 4.0"
+<div align="center">
 
-  currently:
-    - "🔭 Building end-to-end ML & Big Data pipelines"
-    - "📊 Working on Smart Agri AI — a real-time agricultural monitoring platform"
-    - "🚀 Founder & CEO @ Retzy.eg — thrift e-commerce brand"
-    - "🌱 Actively pursuing internships in AI / ML / Data Science"
+```ini
+[PLAYER PROFILE]
+Name          : Youssef Mohamed
+Class         : Machine Learning Engineer / AI Developer
+Guild         : Arab Open University — CS (AI & Software Dev)
+Level         : 19  (2nd Year — XP still climbing)
+GPA Stat      : 3.18 / 4.0
+Region        : Cairo, Egypt 🇪🇬
+Side Quest    : Founder & CEO @ Retzy.eg (1,600+ followers)
+Current Boss  : Landing an AI/ML Internship 🎯
+Play Style    : Night-shift grinder 🌙 | Ambivert
+```
 
-  strengths:
-    - "End-to-end ML pipeline design (data → model → deployment)"
-    - "Big Data engineering with Kafka, Spark & Airflow"
-    - "Cross-functional team leadership"
-    - "Rapid prototyping & production-ready dashboards"
+</div>
 
-  fun_fact: "I run a business (Retzy.eg) alongside building AI systems ⚡"
+### ⚡ XP BAR — Core Skills
+
+```
+Python       ████████████████████░░  88%
+Machine Learning  ██████████████████░░░░  78%
+Big Data (Kafka/Spark)  ████████████████░░░░░░  70%
+Deep Learning (PyTorch/TF)  ██████████████░░░░░░░░  62%
+SQL          ████████████████░░░░  75%
+Leadership   █████████████████░░░  80%
 ```
 
 <br/>
 
-## 🛠️ Tech Stack
+## 🕹️ SKILL TREE (Tech Stack)
 
 <div align="center">
 
-### Languages
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+**⚔️ Weapons (Languages)**
 
-### Machine Learning & Data Science
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spark%20MLlib-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-FF00E4?style=for-the-badge&logo=python&logoColor=00F0FF"/>
+<img src="https://img.shields.io/badge/SQL-8A2BE2?style=for-the-badge&logo=postgresql&logoColor=00F0FF"/>
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
 
-### Big Data & MLOps
-<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+**🧬 Spells (AI / ML)**
 
-### Tools & Platforms
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=EE4C2C"/>
+<img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FF6F00"/>
+<img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=F7931E"/>
+<img src="https://img.shields.io/badge/Spark%20MLlib-000000?style=for-the-badge&logo=apachespark&logoColor=E25A1C"/>
+
+**🏰 Base Building (Big Data / MLOps)**
+
+<img src="https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Airflow-000000?style=for-the-badge&logo=apacheairflow&logoColor=017CEE"/>
+<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED"/>
+<img src="https://img.shields.io/badge/MLflow-000000?style=for-the-badge&logo=mlflow&logoColor=0194E2"/>
+
+**🛠️ Inventory (Tools)**
+
+<img src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FF4B4B"/>
+<img src="https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=F37626"/>
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-000000?style=for-the-badge&logo=powerbi&logoColor=F2C811"/>
 
 </div>
 
 <br/>
 
-## 🚀 Featured Projects
+## 🏆 QUEST LOG (Featured Projects)
+
+<table align="center">
+<tr>
+<th>🎯 Quest</th>
+<th>📜 Mission Brief</th>
+<th>🧩 Loot / Tech Used</th>
+<th>💎 Rank</th>
+</tr>
+
+<tr>
+<td><b>🌾 Smart Agri AI</b><br/><a href="https://github.com/youssef-mm/smart-agri-ai">[Open Repo]</a></td>
+<td>Real-time agricultural monitoring dashboard. Led a 4-player squad through full pipeline — ingestion → ML → deployment.</td>
+<td>Kafka, PySpark, Airflow, Docker, Spark MLlib</td>
+<td>⭐⭐⭐⭐⭐<br/>S-Rank</td>
+</tr>
+
+<tr>
+<td><b>📋 180 Daraga</b><br/><a href="https://github.com/youssef-mm/180-daraga-app">[Open Repo]</a></td>
+<td>Full-stack attendance system with live tracking & role-based dashboards. Solo full-stack raid.</td>
+<td>React Native, Node.js, MySQL</td>
+<td>⭐⭐⭐⭐<br/>A-Rank</td>
+</tr>
+
+<tr>
+<td><b>💰 ALEX-Gensave</b><br/><a href="https://github.com/youssef-mm/ALEXBANK-GenSave">[Open Repo]</a></td>
+<td>Fintech micro-savings concept + pitch deck for ALEXBANK, designed around Gen-Z saving habits.</td>
+<td>Strategy, Fintech UX, Pitch Design</td>
+<td>⭐⭐⭐⭐<br/>A-Rank</td>
+</tr>
+
+<tr>
+<td><b>🛍️ Retzy.eg</b><br/><a href="https://www.instagram.com/retzy.eg">[Visit Shop]</a></td>
+<td>Founded & run a thrift e-commerce guild — 1,600+ followers strong. Real-world business grind, not a simulation.</td>
+<td>E-commerce, Branding, Ops</td>
+<td>⭐⭐⭐⭐⭐<br/>Founder Class</td>
+</tr>
+
+</table>
+
+<br/>
+
+## 📈 LIVE STATS (Game Dashboard)
 
 <div align="center">
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| 🌾 **[Smart Agri AI](https://github.com/youssef-mm/smart-agri-ai)** | Real-time agricultural monitoring & prediction dashboard built with a full Big Data pipeline — led a 4-person team from data ingestion to deployment. | ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![PySpark](https://img.shields.io/badge/-PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| 📋 **[180 Daraga — Attendance App](https://github.com/youssef-mm/180-daraga-app)** | Full-stack attendance management system with real-time tracking and role-based dashboards. | ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| 💰 **[ALEX-Gensave](https://github.com/youssef-mm/ALEXBANK-GenSave)** | Micro-savings fintech concept & pitch deck designed for ALEXBANK, focused on Gen-Z savings habits. | ![Fintech](https://img.shields.io/badge/-Fintech-0052CC?style=flat-square) ![Pitch%20Deck](https://img.shields.io/badge/-Strategy-6E56CF?style=flat-square) |
-| 🛍️ **[Retzy.eg](https://www.instagram.com/retzy.eg)** | Founded & operate an online thrift/clothing e-commerce brand with 1,600+ followers, managing branding, ops, and growth. | ![E-commerce](https://img.shields.io/badge/-E--commerce-FF9900?style=flat-square) ![Branding](https://img.shields.io/badge/-Branding-EC4899?style=flat-square) |
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=youssef-mm&show_icons=true&theme=synthwave&hide_border=true&bg_color=0d0d1a&title_color=FF00E4&icon_color=00F0FF&text_color=e0e0ff"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-mm&layout=compact&theme=synthwave&hide_border=true&bg_color=0d0d1a&title_color=FF00E4&text_color=e0e0ff"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=youssef-mm&theme=nightowl&hide_border=true&background=0d0d1a&ring=FF00E4&fire=00F0FF&currStreakLabel=00F0FF"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=youssef-mm&theme=synthwave&hide_border=true&bg_color=0d0d1a&color=00F0FF&line=FF00E4&point=FFFFFF"/>
 
 </div>
 
 <br/>
 
-## 📊 GitHub Stats
+## 🏅 ACHIEVEMENTS UNLOCKED
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=C9D1D9"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=react&hide_border=true&background=0D1117&ring=00F0FF&fire=00F0FF&currStreakLabel=00F0FF"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F0FF&line=00F0FF&point=FFFFFF"/>
+`🏆 97.5% Score — NTI Big Data Summer Training`
+`🏆 Squad Leader — Smart Agri AI (4-person team)`
+`🏆 38+ Certifications Collected`
+`🏆 Founder Badge — Retzy.eg`
+`🏆 2nd Place — ALX Voltra Pitch Competition`
 
 </div>
 
 <br/>
 
-## 🌐 Connect With Me
+## 🎧 CONNECT / CO-OP INVITE
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/youssef-mohamed-mm/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
 <a href="mailto:yousseefmoahmmed7@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 <a href="https://www.kaggle.com/youseefmm">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kaggle-000000?style=for-the-badge&logo=kaggle&logoColor=20BEFF"/>
 </a>
 <a href="https://youssefmohamedai.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://www.instagram.com/retzy.eg">
-  <img src="https://img.shields.io/badge/Retzy.eg-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Retzy.eg-000000?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
 </a>
 
 </div>
@@ -143,8 +181,8 @@ about_me:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:00F0FF,50:FF00E4,100:8A2BE2&height=110&section=footer"/>
 
-⭐️ *"Turning data into decisions, one model at a time."*
+`> PRESS START TO CONTINUE THE GRIND 🎮⚡`
 
 </div>
