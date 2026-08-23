@@ -1,11 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:8A2BE2,50:FF00E4,100:00F0FF&height=230&section=header&text=YOUSSEF.exe&fontSize=65&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=%3C%20AI%20Player%20%7C%20ML%20Engineer%20%7C%20Level%2019%20%3E&descAlignY=58&descSize=18&descColor=00F0FF" width="100%"/>
+<!-- Cyber Slice Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:8A2BE2,50:FF00E4,100:00F0FF&height=230&section=header&text=YOUSSEF.exe&fontSize=65&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=%3C%20AI%20Player%20%7C%20ML%20Engineer%20%7C%20Level%2019%20%3E&descFontAlignY=58&descFontSize=18&descColor=00F0FF" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2500&pause=900&color=FF00E4&center=true&vCenter=true&width=750&lines=LOADING+AI.MODELS...;INITIALIZING+NEURAL_NET;PLAYER%3A+YOUSSEF+MOHAMED;CLASS%3A+MACHINE+LEARNING+ENGINEER;STATUS%3A+READY+TO+DEPLOY" alt="Typing SVG" />
+<!-- Retro Arcade Typing Animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2500&pause=900&color=FF00E4&center=true&vCenter=true&width=750&lines=LOADING+AI.MODELS...;INITIALIZING+NEURAL_NET;PLAYER%3A+YOUSSEF+MOHAMED;CLASS%3A+MACHINE+LEARNING+ENGINEER;STATUS%3A+READY+TO+DEPLOY" alt="Typing SVG" />
 
 <br/><br/>
 
+<!-- Visitor Counter Badge -->
 <img src="https://komarev.com/ghpvc/?username=youssef-mm&label=VISITORS+DETECTED&color=FF00E4&style=for-the-badge"/>
 
 </div>
