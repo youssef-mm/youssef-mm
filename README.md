@@ -89,9 +89,9 @@ about_me:
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| 🌾 **[Smart Agri AI](https://github.com/YOUR_GITHUB_USERNAME/smart-agri-ai)** | Real-time agricultural monitoring & prediction dashboard built with a full Big Data pipeline — led a 4-person team from data ingestion to deployment. | ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![PySpark](https://img.shields.io/badge/-PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| 📋 **[180 Daraga — Attendance App](https://github.com/YOUR_GITHUB_USERNAME/180-daraga)** | Full-stack attendance management system with real-time tracking and role-based dashboards. | ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| 💰 **[ALEX-Gensave](https://github.com/YOUR_GITHUB_USERNAME/alex-gensave)** | Micro-savings fintech concept & pitch deck designed for ALEXBANK, focused on Gen-Z savings habits. | ![Fintech](https://img.shields.io/badge/-Fintech-0052CC?style=flat-square) ![Pitch%20Deck](https://img.shields.io/badge/-Strategy-6E56CF?style=flat-square) |
+| 🌾 **[Smart Agri AI](https://github.com/youssef-mm/smart-agri-ai)** | Real-time agricultural monitoring & prediction dashboard built with a full Big Data pipeline — led a 4-person team from data ingestion to deployment. | ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![PySpark](https://img.shields.io/badge/-PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| 📋 **[180 Daraga — Attendance App](https://github.com/youssef-mm/180-daraga-app)** | Full-stack attendance management system with real-time tracking and role-based dashboards. | ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| 💰 **[ALEX-Gensave](https://github.com/youssef-mm/ALEXBANK-GenSave)** | Micro-savings fintech concept & pitch deck designed for ALEXBANK, focused on Gen-Z savings habits. | ![Fintech](https://img.shields.io/badge/-Fintech-0052CC?style=flat-square) ![Pitch%20Deck](https://img.shields.io/badge/-Strategy-6E56CF?style=flat-square) |
 | 🛍️ **[Retzy.eg](https://www.instagram.com/retzy.eg)** | Founded & operate an online thrift/clothing e-commerce brand with 1,600+ followers, managing branding, ops, and growth. | ![E-commerce](https://img.shields.io/badge/-E--commerce-FF9900?style=flat-square) ![Branding](https://img.shields.io/badge/-Branding-EC4899?style=flat-square) |
 
 </div>
@@ -124,13 +124,13 @@ about_me:
 <a href="https://www.linkedin.com/in/youssef-mohamed-mm/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:yousseefmoahmmed@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://www.kaggle.com/YOUR_KAGGLE_USERNAME">
+<a href="https://www.kaggle.com/youseefmm">
   <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
 </a>
-<a href="https://YOUR_PORTFOLIO_LINK.com">
+<a href="https://youssefmohamedai.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://www.instagram.com/retzy.eg">
