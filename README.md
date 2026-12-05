@@ -1,5 +1,9 @@
 ![YOUSSEF.exe pixel-art banner with a spaceship over the Giza pyramids](./assets/arcade-banner.png)
 
+<p align="center">
+  <img src="./assets/arcade-typing.gif" alt="Arcade intro for Youssef Mohamed, Machine Learning Engineer" width="528">
+</p>
+
 **Player profile** · I'm Youssef Mohamed, a computer science student at Arab Open University in Cairo. I build machine learning applications in Python.
 
 [Portfolio](https://youssefmohamedai.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/youssef-mohamed-mm)
