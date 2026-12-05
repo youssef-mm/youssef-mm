@@ -1,10 +1,10 @@
-# Youssef Mohamed
+![YOUSSEF.exe pixel-art banner with a spaceship over the Giza pyramids](./assets/arcade-banner.png)
 
-I'm a computer science student at Arab Open University in Cairo. I build machine learning applications in Python. My work ranges from forecasting crop yields with streaming data to explaining how a classifier reached a prediction.
+**Player profile** · I'm Youssef Mohamed, a computer science student at Arab Open University in Cairo. I build machine learning applications in Python.
 
 [Portfolio](https://youssefmohamedai.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/youssef-mohamed-mm)
 
-## Selected projects
+## 🎮 Quest log · Selected projects
 
 - **[Smart Agri AI](https://github.com/youssef-mm/smart-agri-ai)** streams soil and weather readings through Kafka and PySpark. A Streamlit dashboard shows how predicted crop yield changes as new readings arrive.
 - **[Diabetes Prediction](https://github.com/youssef-mm/GTC-ML-Project-2---Diabetes-Prediction-Model)** compares classifiers on medical and lifestyle data. The project uses SHAP and LIME to explore which features influenced a prediction.
