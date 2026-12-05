@@ -6,12 +6,18 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=youssef-mm&amp;label=VISITORS+DETECTED&amp;color=FF00E4&amp;style=for-the-badge" height="24" alt="Visitors detected">
-  <a href="https://youssefmohamedai.vercel.app/"><img src="./assets/button-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.youssefmohamedai.tech/"><img src="./assets/button-portfolio.svg" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/youssef-mohamed-mm"><img src="./assets/button-linkedin.svg" alt="LinkedIn"></a>
   <a href="https://github.com/youssef-mm"><img src="./assets/button-github.svg" alt="GitHub"></a>
 </p>
 
-**Player profile** · I'm Youssef Mohamed, a computer science student at Arab Open University in Cairo. I build machine learning applications in Python.
+```text
+╔════════ PLAYER PROFILE ════════╗
+║  NAME    Youssef Mohamed       ║
+║  CLASS   AI / ML Developer     ║
+║  REGION  Cairo, Egypt          ║
+╚════════════════════════════════╝
+```
 
 ## 🎮 Quest log · Selected projects
 
